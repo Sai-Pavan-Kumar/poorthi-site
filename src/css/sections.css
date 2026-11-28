@@ -92,6 +92,7 @@
   .foot__links { display: grid; grid-template-columns: 1fr 1fr; justify-self: stretch; }
 }
 .foot__legal { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 1rem; font-size: 15px; color: var(--foot-soft); }
+.foot__legal > a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .foot__social { display: flex; color: var(--pale); }
 .foot__social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; }
 .foot__credit { white-space: nowrap; font: 700 clamp(14px, 1.4vw, 18px)/1.3 var(--font-display); }
